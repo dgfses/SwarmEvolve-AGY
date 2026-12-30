@@ -1,0 +1,5 @@
+numpy>=1.26.0
+scipy>=1.11.0
+pytest>=8.0.0
+# Optional (DeepSeek / OpenRouter / OpenAI / Groq / Ollama work out of the box with zero extra SDKs):
+# google-genai>=1.0.0
