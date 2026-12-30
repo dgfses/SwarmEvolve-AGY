@@ -2,7 +2,7 @@
 
 Implementasi **SwarmEvolve** (diadaptasi dari *SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization*, arXiv:2611.08483, mode *short-text 40-token swarm* pada Appendix A.1) untuk **Google Antigravity** dan **Third-Party LLM Harness** (DeepSeek, OpenRouter, OpenAI, Groq, Ollama, Gemini).
 
-Sistem ini dirancang khusus untuk menemukan dan mengoptimasi program komputasi matematis, numerik, dan algoritmik yang memiliki skor objektif terukur — tanpa GPU lokal dan tanpa ketergantungan pada bobot LLM open-source.
+Sistem ini dirancang khusus untuk menemukan dan mengoptimasi program komputasi matematis, numerik, dan algoritmik yang memiliki skor objektif terukur tanpa GPU lokal dan tanpa ketergantungan pada bobot LLM open-source.
 
 ---
 
